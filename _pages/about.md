@@ -42,17 +42,17 @@ I am always happy to chat about any of these topics — feel free to reach out a
 
 - **[SWIFT: Self-guided Weak-to-strong dIFfusion models via Target extrapolation](https://arxiv.org/abs/2610.25844)**\\
 **<u>Yanjin He</u>**, Cuifeng Shen, Wanzhou Lei, Maohua Li, Tao Lan, Kan Liu, Hanlin Tang, Qing Qu\\
-**_arXiv preprint_**, 2026.10\\
+**_ICLR 2027_**\\
 <span class="pub-links"><a class="pub-btn pub-btn--pdf" href="/papers/swift.pdf"><i class="fas fa-file-pdf"></i>PDF</a><a class="pub-btn pub-btn--arxiv" href="https://arxiv.org/abs/2610.25844"><i class="icon-arxiv" aria-hidden="true"></i>arXiv</a><a class="pub-btn pub-btn--alphaxiv" href="https://www.alphaxiv.org/abs/2610.25844"><i class="icon-alphaxiv" aria-hidden="true"></i>alphaXiv</a><a class="pub-btn pub-btn--slides" href="/papers/swift_slides.pdf"><i class="icon-slides" aria-hidden="true"></i>Slides</a><a class="pub-btn pub-btn--blog" href="/swift/"><i class="fas fa-pen-nib"></i>Blog</a></span>
 
 - **[Scaling and Distilling Text Embeddings for Better Diffusibility](https://arxiv.org/abs/2610.01016)**\\
 Zekai Zhang, Yunjie Tian, **<u>Yanjin He</u>**, Xiaoyan Zhang, Dongdi Zhao, Qing Qu, Di Fu\\
-**_arXiv preprint_**, 2026.10\\
+**_ICLR 2027_**\\
 <span class="pub-links"><a class="pub-btn pub-btn--pdf" href="https://arxiv.org/pdf/2610.01016"><i class="fas fa-file-pdf"></i>PDF</a><a class="pub-btn pub-btn--arxiv" href="https://arxiv.org/abs/2610.01016"><i class="icon-arxiv" aria-hidden="true"></i>arXiv</a><a class="pub-btn pub-btn--alphaxiv" href="https://www.alphaxiv.org/abs/2610.01016"><i class="icon-alphaxiv" aria-hidden="true"></i>alphaXiv</a><a class="pub-btn pub-btn--code" href="https://github.com/la0ka1/diffusing-scaled-text-embeddings"><i class="fab fa-github"></i>GitHub</a><a class="pub-btn pub-btn--blog" href="https://la0ka1.github.io/diffusing-scaled-text-embeddings/"><i class="fas fa-pen-nib"></i>Blog</a></span>
 
 - **[Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate](https://arxiv.org/abs/2610.04781)**\\
 Wanzhou Lei, Cuifeng Shen, **<u>Yanjin He</u>**, Maohua Li, Hua Yuan, Per-Olof Persson, Tao Lan, Kan Liu, Hanlin Tang\\
-**_arXiv preprint_**, 2026.10\\
+**_ICLR 2027_**\\
 <span class="pub-links"><a class="pub-btn pub-btn--pdf" href="https://arxiv.org/pdf/2610.04781"><i class="fas fa-file-pdf"></i>PDF</a><a class="pub-btn pub-btn--arxiv" href="https://arxiv.org/abs/2610.04781"><i class="icon-arxiv" aria-hidden="true"></i>arXiv</a><a class="pub-btn pub-btn--alphaxiv" href="https://www.alphaxiv.org/abs/2610.04781"><i class="icon-alphaxiv" aria-hidden="true"></i>alphaXiv</a></span>
 
 - **[Pre-trained Models Perform the Best When Token Distributions Follow Zipf's Law](https://aclanthology.org/2025.emnlp-main.1421/)**\\
@@ -96,6 +96,8 @@ Wanzhou Lei, Cuifeng Shen, **<u>Yanjin He</u>**, Maohua Li, Hua Yuan, Per-Olof P
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 3 Papers (1 as first author) accepted by **ICLR 2027**.
+- *2026.10*: &nbsp;🎤 Gave a talk at **HKU**.
 - *2026.10*: &nbsp;📄 Two papers on diffusion models and one paper on diffusion language models are now available on arXiv.
 - *2026.09*: &nbsp;🎓 Started my Ph.D. in EECS at the **University of Michigan, Ann Arbor**, joining the **[DeepThink Lab](https://deepthink-umich.github.io/)** led by [Prof. Qing Qu](https://qingqu.engin.umich.edu/).
 - *2026.06*: &nbsp;✈️ Started a research internship at **Alibaba** in Hangzhou.
